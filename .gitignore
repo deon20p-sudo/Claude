@@ -7,3 +7,7 @@ voice/_model/
 audio/*.wav
 audio/__pycache__/
 voice/__pycache__/
+
+# day-trader skills: runtime state (watchlists, plans, orders, prices)
+trader/
+.claude/skills/**/__pycache__/
